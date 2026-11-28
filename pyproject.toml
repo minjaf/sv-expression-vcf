@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sv-expression-vcf"
+version = "0.1.0"
+description = "Predict tissue-specific RNA-seq effects of human genomic variants and oriented breakends"
+requires-python = ">=3.11"
+dependencies = ["alphagenome==2.0.0"]
+
+[project.scripts]
+svexpr = "svexpr.__main__:main"
+
+[tool.setuptools]
+packages = ["svexpr"]

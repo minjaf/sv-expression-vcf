@@ -1,0 +1,16 @@
+##fileformat=VCFv4.3
+##reference=GRCh38
+##contig=<ID=chr11,length=135086622>
+##contig=<ID=chr12,length=133275309>
+##ALT=<ID=DEL,Description="Deletion">
+##ALT=<ID=DUP:TANDEM,Description="Direct tandem duplication">
+##ALT=<ID=INV,Description="Simple inversion">
+##INFO=<ID=SVTYPE,Number=1,Type=String,Description="Type of structural variant">
+##INFO=<ID=END,Number=1,Type=Integer,Description="Last affected reference base">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr11	5206000	demo_snv	G	T	.	PASS	.
+chr11	5207000	demo_ins	G	GAC	.	PASS	.
+chr11	5208000	demo_del	A	<DEL>	.	PASS	END=5208200;SVTYPE=DEL
+chr11	5209000	demo_dup	T	<DUP:TANDEM>	.	PASS	END=5209200;SVTYPE=DUP
+chr11	5210000	demo_inv	T	<INV>	.	PASS	END=5210200;SVTYPE=INV
+chr11	5211000	demo_junction	G	]chr12:40000000]G	.	PASS	SVTYPE=BND

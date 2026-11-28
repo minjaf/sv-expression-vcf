@@ -1,0 +1,13 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##source=Khabarova_2026_cases_project_model_inputs
+##contig=<ID=chr2,length=242193529>
+##contig=<ID=chr3,length=198295559>
+##contig=<ID=chr7,length=159345973>
+##ALT=<ID=DEL,Description="Deletion">
+##INFO=<ID=END,Number=1,Type=Integer,Description="Last deleted reference base (inclusive)">
+##INFO=<ID=SVLEN,Number=1,Type=Integer,Description="Length change in bases">
+##INFO=<ID=SVTYPE,Number=1,Type=String,Description="Structural variant type">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr2	44953052	SIX3_DEL	G	<DEL>	.	.	SVTYPE=DEL;END=45081332;SVLEN=-128280
+chr7	70878619	AUTS2_JUNCTION	G	G]chr3:66919404]	.	.	SVTYPE=BND

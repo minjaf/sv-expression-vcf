@@ -1,0 +1,7 @@
+event_id	gene	transcript
+demo_snv	HBB	
+demo_ins	HBB	
+demo_del	HBB	
+demo_dup	HBB	
+demo_inv	HBB	
+demo_junction	HBB	ENST00000335295.4
